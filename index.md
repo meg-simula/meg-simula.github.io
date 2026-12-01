@@ -9,12 +9,16 @@ I am [Chief Research Scientist](https://www.simula.no/people/meg) in the [Depart
 and Deputy Director of the [K. G. Jebsen Centre for Brain Fluid
 Research](https://www.med.uio.no/klinmed/forskning/sentre/kg-jebsen-hjerneveske/index.html). 
 
+My [2026 Advent](https://marierognes.org/advent-2026) Calendar
+
 My research focuses on numerics for partial differential equations, high-performance mathematical software, and high-fidelity modeling of excitable tissue, targeting frontier research both in computational mathematics and in the neurosciences. For publications and bio, see Marie E. Rognes at [Google scholar](https://scholar.google.com/citations?user=BHyQJSAAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0002-6872-3710). For a 2025 presentation of key lines of current research, see <a href="https://doi.org/10.5281/zenodo.17093210">Brain membranes and vasculature: a computational mathematics tale of dimensional gaps</a>. 
+
 
 I have been a core developer (2007--) and Steering Council Member (2016--2024) of the [FEniCS Project](https://www.fenicsproject.org) and a founding member of the [Dolfin-adjoint](https://www.dolfin-adjoint.org/en/latest/) project
 (2011--).
 
 <h3>Current research projects </h3>
+
 
 [Centre for Digital Neurotechnology](https://www.simula.no/research/research-centres/centre-digital-neurotechnology), Simula Research Laboratory, 2026-- (Director and Principal investigator)
 
